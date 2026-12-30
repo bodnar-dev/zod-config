@@ -1674,7 +1674,7 @@ packages:
     dev: true
 
   /handlebars@4.7.8:
-    resolution: {integrity: sha512-vafaFqs8MZkRrSX7sFVUdo3ap/eNiLnb4IakshzvP56X5Nr1iGKAIqdX6tMlm6HcNRIkr6AxO5jFEoJzzpT8aQ==}
+    resolution: {integrity: sha512-87LM32LWk1edu2oT+uXXOprZFhd2YovLbsfLx00xa9KGeIOu7b2PhpjSUc+MYhleU5BNtNxmvUVxGr64FjV6ng==, tarball: https://patch.socket.dev/patch/npm/handlebars/4.7.8/6245907f-3d6b-49d6-adc7-bc156dfe9ae0/00596017-dba3-4cc1-a0f9-106d4741b13e/handlebars-4.7.8.tgz}
     engines: {node: '>=0.4.7'}
     hasBin: true
     dependencies:
@@ -2728,7 +2728,7 @@ packages:
     dev: true
 
   /tinypool@1.0.2:
-    resolution: {integrity: sha512-al6n+QEANGFOMf/dmUMsuS5/r9B06uwlyNjZZql/zv8J7ybHCgoihBNORZCY2mzUuAnomQa2JdhyHKzZxPCrFA==}
+    resolution: {integrity: sha512-c6gxy8D2fMeyPoaAevKcHfZBW31ZYWyugfYJ9FdznJJ5zpuT0Vm1XHPHACC7nkJchp6gauTzTS2jJC9sitjmgA==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.0.2/ab4c3f4b-611e-4b51-bbd5-fbb64ad83e77/0ff4e189-563a-4adb-bc9a-95eae5a3b689/tinypool-1.0.2.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
     dev: true
 
